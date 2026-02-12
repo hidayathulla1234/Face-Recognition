@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <tittle>HTML FORMS</tittle>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h1>HTML FORMS</h1>
+
+    <form action="/submit" method="post">
+        <input type="text" name="science" placeholder="Science"><br><br>
+        <input type="text" name="maths" placeholder="Maths"><br><br>
+        <input type="text" name="c" placeholder="C"><br><br>
+        <input type="text" name="datascience" placeholder="Data Science"><br><br>
+
+        <button type="submit">Submit</button>
+       
+    </form>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
